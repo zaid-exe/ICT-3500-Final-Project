@@ -1,0 +1,114 @@
+/* ============================
+	Mohammad Abu Zaid
+	University of Denver College of Professional Studies 
+	November 14, 2025
+	Instructor: Dr. Ryan Rucker 
+	Director: Michelle Kruse-Crocker, Ph.D. 
+	Dean: Michael McGuire, M.L.S. 
+   ============================ */
+/* Based on Bootstrap Templates
+   Link: https://getbootstrap.com/docs/5.3/examples/
+*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #121212;
+  color: #e3e3e3;
+  margin: 0;
+}
+
+.cover-container {
+  max-width: 60rem;
+}
+
+.site-header {
+  background-color: #121212;
+}
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.site-header .nav-link.active {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.site-footer {
+  background-color: #121212;
+  color: #aaa;
+}
+
+.hero-section article,
+.support-article,
+.guide-list article,
+.info-columns .column {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.float-layout {
+  margin-top: 1rem;
+}
+
+.float-layout .float-column {
+  float: left;
+  width: 32%;
+  margin-right: 2%;
+  margin-bottom: 1rem;
+}
+
+.float-layout .float-column:last-child {
+  margin-right: 0;
+}
+
+.clearfix::after,
+.float-layout::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.info-columns .column {
+  float: left;
+  width: 48%;
+  margin-right: 4%;
+}
+
+.info-columns .column:last-child {
+  margin-right: 0;
+}
+
+.signup-form .form-label {
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .float-layout .float-column {
+    width: 48%;
+    margin-right: 4%;
+  }
+}
+
+@media (max-width: 768px) {
+  .float-layout .float-column,
+  .info-columns .column {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .site-header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-header .nav {
+    margin-top: 0.5rem;
+  }
+}
+
+.page-with-fixed-header main {
+  padding-top: 5rem;
+}
